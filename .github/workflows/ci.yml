@@ -36,4 +36,8 @@ jobs:
         with:
           php-version: "8.4"
       - run: composer create-project laravel/laravel /tmp/app --no-interaction --prefer-dist
-      - run: php export/lang-export.php /tmp/app /tmp/export && ls /tmp/export && grep -q '"owlfold-laravel-lang": 1' /tmp/export/en.json
+      - run: |
+          php export/lang-export.php /tmp/app /tmp/export
+          ls /tmp/export
+          grep -q '"owlfold-laravel-lang": 1' /tmp/export/en.json
+          php export/lang-export.php /tmp/app /tmp/export --check
