@@ -1,0 +1,5139 @@
+{
+    "laravel": "v13.45.0",
+    "locales": [
+        "ar",
+        "en",
+        "fr",
+        "pl",
+        "ru",
+        "uk"
+    ],
+    "lines": [
+        {
+            "locale": "ar",
+            "key": "messages",
+            "value": {
+                "apples": "لا تفاح|تفاحة واحدة|تفاحتان|:count تفاحات|:count تفاحة|:count تفاحة"
+            }
+        },
+        {
+            "locale": "ar",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "apples": "لا تفاح|تفاحة واحدة|تفاحتان|:count تفاحات|:count تفاحة|:count تفاحة"
+            }
+        },
+        {
+            "locale": "ar",
+            "key": "messages",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ar",
+            "key": "messages.welcome",
+            "value": "Welcome, :name!"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Welcome, ada lovelace!"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.welcome",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "value": "لا تفاح|تفاحة واحدة|تفاحتان|:count تفاحات|:count تفاحة|:count تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "لا تفاح|تفاحة واحدة|تفاحتان|:count تفاحات|:count تفاحة|:count تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "ar",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "ar",
+            "key": "messages.empty",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.only_en",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested",
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep :Thing"
+                }
+            }
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep Ёлка"
+                }
+            }
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.title",
+            "value": "Nested title"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Nested title"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.title",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.deeper",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.list",
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "ar",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "ar",
+            "key": "messages.list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.list.1",
+            "value": "Second"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Second"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.list.1",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.shout",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "Save",
+            "value": "Save"
+        },
+        {
+            "locale": "ar",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Save"
+        },
+        {
+            "locale": "ar",
+            "key": "Save",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "Hello, :name",
+            "value": "Hello, :name"
+        },
+        {
+            "locale": "ar",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello, ada lovelace"
+        },
+        {
+            "locale": "ar",
+            "key": "Hello, :name",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "ar",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "ar",
+            "key": "Blank",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "ar",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "ar",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ar",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "ar",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "ar",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        },
+        {
+            "locale": "en",
+            "key": "messages",
+            "value": {
+                "welcome": "Welcome, :name!",
+                "apples": ":count apple|:count apples",
+                "ranges": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)",
+                "empty": "",
+                "only_en": "English only",
+                "nested": {
+                    "title": "Nested title",
+                    "deeper": {
+                        "line": "Deep :Thing"
+                    }
+                },
+                "list": [
+                    "First",
+                    "Second",
+                    "Third"
+                ],
+                "empty_list": [],
+                "shout": "Hello :NAME and :Name"
+            }
+        },
+        {
+            "locale": "en",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "welcome": "Welcome, ada lovelace!",
+                "apples": ":count apple|:count apples",
+                "ranges": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)",
+                "empty": "",
+                "only_en": "English only",
+                "nested": {
+                    "title": "Nested title",
+                    "deeper": {
+                        "line": "Deep Ёлка"
+                    }
+                },
+                "list": [
+                    "First",
+                    "Second",
+                    "Third"
+                ],
+                "empty_list": [],
+                "shout": "Hello ADA LOVELACE and Ada lovelace"
+            }
+        },
+        {
+            "locale": "en",
+            "key": "messages",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.welcome",
+            "value": "Welcome, :name!"
+        },
+        {
+            "locale": "en",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Welcome, ada lovelace!"
+        },
+        {
+            "locale": "en",
+            "key": "messages.welcome",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "value": ":count apple|:count apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ":count apple|:count apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "en",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "en",
+            "key": "messages.empty",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "en",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "en",
+            "key": "messages.only_en",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested",
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep :Thing"
+                }
+            }
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep Ёлка"
+                }
+            }
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.title",
+            "value": "Nested title"
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Nested title"
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.title",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.deeper",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "en",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.list",
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "en",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "en",
+            "key": "messages.list",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.list.1",
+            "value": "Second"
+        },
+        {
+            "locale": "en",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Second"
+        },
+        {
+            "locale": "en",
+            "key": "messages.list.1",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "en",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "en",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "en",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "en",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "en",
+            "key": "messages.shout",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "Save",
+            "value": "Save"
+        },
+        {
+            "locale": "en",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Save"
+        },
+        {
+            "locale": "en",
+            "key": "Save",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "Hello, :name",
+            "value": "Hello, :name"
+        },
+        {
+            "locale": "en",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello, ada lovelace"
+        },
+        {
+            "locale": "en",
+            "key": "Hello, :name",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "en",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "en",
+            "key": "Blank",
+            "has_for_locale": true
+        },
+        {
+            "locale": "en",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "en",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "en",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "en",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "en",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "en",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages",
+            "value": {
+                "apples": ":count pomme|:count pommes",
+                "welcome": "Bienvenue, :name !"
+            }
+        },
+        {
+            "locale": "fr",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "apples": ":count pomme|:count pommes",
+                "welcome": "Bienvenue, ada lovelace !"
+            }
+        },
+        {
+            "locale": "fr",
+            "key": "messages",
+            "has_for_locale": true
+        },
+        {
+            "locale": "fr",
+            "key": "messages.welcome",
+            "value": "Bienvenue, :name !"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Bienvenue, ada lovelace !"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.welcome",
+            "has_for_locale": true
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "value": ":count pomme|:count pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ":count pomme|:count pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "has_for_locale": true
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "fr",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "fr",
+            "key": "messages.empty",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.only_en",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested",
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep :Thing"
+                }
+            }
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep Ёлка"
+                }
+            }
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.title",
+            "value": "Nested title"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Nested title"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.title",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.deeper",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.list",
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "fr",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "fr",
+            "key": "messages.list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.list.1",
+            "value": "Second"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Second"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.list.1",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.shout",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "Save",
+            "value": "Save"
+        },
+        {
+            "locale": "fr",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Save"
+        },
+        {
+            "locale": "fr",
+            "key": "Save",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "Hello, :name",
+            "value": "Hello, :name"
+        },
+        {
+            "locale": "fr",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello, ada lovelace"
+        },
+        {
+            "locale": "fr",
+            "key": "Hello, :name",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "fr",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "fr",
+            "key": "Blank",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "fr",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "fr",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "fr",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "fr",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "fr",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages",
+            "value": {
+                "apples": ":count jabłko|:count jabłka|:count jabłek"
+            }
+        },
+        {
+            "locale": "pl",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "apples": ":count jabłko|:count jabłka|:count jabłek"
+            }
+        },
+        {
+            "locale": "pl",
+            "key": "messages",
+            "has_for_locale": true
+        },
+        {
+            "locale": "pl",
+            "key": "messages.welcome",
+            "value": "Welcome, :name!"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Welcome, ada lovelace!"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.welcome",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "value": ":count jabłko|:count jabłka|:count jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ":count jabłko|:count jabłka|:count jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "has_for_locale": true
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "pl",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "pl",
+            "key": "messages.empty",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.only_en",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested",
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep :Thing"
+                }
+            }
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep Ёлка"
+                }
+            }
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.title",
+            "value": "Nested title"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Nested title"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.title",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.deeper",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.list",
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "pl",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "pl",
+            "key": "messages.list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.list.1",
+            "value": "Second"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Second"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.list.1",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.shout",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "Save",
+            "value": "Save"
+        },
+        {
+            "locale": "pl",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Save"
+        },
+        {
+            "locale": "pl",
+            "key": "Save",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "Hello, :name",
+            "value": "Hello, :name"
+        },
+        {
+            "locale": "pl",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello, ada lovelace"
+        },
+        {
+            "locale": "pl",
+            "key": "Hello, :name",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "pl",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "pl",
+            "key": "Blank",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "pl",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "pl",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "pl",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "pl",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "pl",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "messages",
+            "value": {
+                "welcome": "Добро пожаловать, :name!",
+                "apples": ":count яблоко|:count яблока|:count яблок",
+                "ranges": "{0} Нет элементов|[1,4] Несколько (:count)|[5,*] Много (:count)",
+                "nested": {
+                    "title": "Вложенный заголовок"
+                },
+                "list": [
+                    "Первый",
+                    "Второй"
+                ],
+                "empty_list": []
+            }
+        },
+        {
+            "locale": "ru",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "welcome": "Добро пожаловать, ada lovelace!",
+                "apples": ":count яблоко|:count яблока|:count яблок",
+                "ranges": "{0} Нет элементов|[1,4] Несколько (:count)|[5,*] Много (:count)",
+                "nested": {
+                    "title": "Вложенный заголовок"
+                },
+                "list": [
+                    "Первый",
+                    "Второй"
+                ],
+                "empty_list": []
+            }
+        },
+        {
+            "locale": "ru",
+            "key": "messages",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.welcome",
+            "value": "Добро пожаловать, :name!"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Добро пожаловать, ada lovelace!"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.welcome",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "value": ":count яблоко|:count яблока|:count яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ":count яблоко|:count яблока|:count яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "value": "{0} Нет элементов|[1,4] Несколько (:count)|[5,*] Много (:count)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} Нет элементов|[1,4] Несколько (:count)|[5,*] Много (:count)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "ru",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "ru",
+            "key": "messages.empty",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.only_en",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested",
+            "value": {
+                "title": "Вложенный заголовок"
+            }
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Вложенный заголовок"
+            }
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.title",
+            "value": "Вложенный заголовок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Вложенный заголовок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.title",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.deeper",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "messages.list",
+            "value": [
+                "Первый",
+                "Второй"
+            ]
+        },
+        {
+            "locale": "ru",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "Первый",
+                "Второй"
+            ]
+        },
+        {
+            "locale": "ru",
+            "key": "messages.list",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.list.1",
+            "value": "Второй"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Второй"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.list.1",
+            "has_for_locale": true
+        },
+        {
+            "locale": "ru",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.shout",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "Save",
+            "value": "Save"
+        },
+        {
+            "locale": "ru",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Save"
+        },
+        {
+            "locale": "ru",
+            "key": "Save",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "Hello, :name",
+            "value": "Hello, :name"
+        },
+        {
+            "locale": "ru",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello, ada lovelace"
+        },
+        {
+            "locale": "ru",
+            "key": "Hello, :name",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "ru",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "ru",
+            "key": "Blank",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "ru",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "ru",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "ru",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "ru",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "ru",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages",
+            "value": {
+                "welcome": "Ласкаво просимо, :name!",
+                "apples": ":count яблуко|:count яблука|:count яблук"
+            }
+        },
+        {
+            "locale": "uk",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "welcome": "Ласкаво просимо, ada lovelace!",
+                "apples": ":count яблуко|:count яблука|:count яблук"
+            }
+        },
+        {
+            "locale": "uk",
+            "key": "messages",
+            "has_for_locale": true
+        },
+        {
+            "locale": "uk",
+            "key": "messages.welcome",
+            "value": "JSON wins over the group"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "JSON wins over the group"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.welcome",
+            "has_for_locale": true
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "value": ":count яблуко|:count яблука|:count яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ":count яблуко|:count яблука|:count яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "has_for_locale": true
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "uk",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "uk",
+            "key": "messages.empty",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.only_en",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested",
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep :Thing"
+                }
+            }
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep Ёлка"
+                }
+            }
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.title",
+            "value": "Nested title"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Nested title"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.title",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.deeper",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.list",
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "uk",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "uk",
+            "key": "messages.list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.list.1",
+            "value": "Second"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Second"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.list.1",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.shout",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "Save",
+            "value": "Зберегти"
+        },
+        {
+            "locale": "uk",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Зберегти"
+        },
+        {
+            "locale": "uk",
+            "key": "Save",
+            "has_for_locale": true
+        },
+        {
+            "locale": "uk",
+            "key": "Hello, :name",
+            "value": "Привіт, :name"
+        },
+        {
+            "locale": "uk",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Привіт, ada lovelace"
+        },
+        {
+            "locale": "uk",
+            "key": "Hello, :name",
+            "has_for_locale": true
+        },
+        {
+            "locale": "uk",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "uk",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "uk",
+            "key": "Blank",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "uk",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "uk",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "uk",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "uk",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "uk",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages",
+            "value": {
+                "welcome": "Welcome, :name!",
+                "apples": ":count apple|:count apples",
+                "ranges": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)",
+                "empty": "",
+                "only_en": "English only",
+                "nested": {
+                    "title": "Nested title",
+                    "deeper": {
+                        "line": "Deep :Thing"
+                    }
+                },
+                "list": [
+                    "First",
+                    "Second",
+                    "Third"
+                ],
+                "empty_list": [],
+                "shout": "Hello :NAME and :Name"
+            }
+        },
+        {
+            "locale": "xx",
+            "key": "messages",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "welcome": "Welcome, ada lovelace!",
+                "apples": ":count apple|:count apples",
+                "ranges": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)",
+                "empty": "",
+                "only_en": "English only",
+                "nested": {
+                    "title": "Nested title",
+                    "deeper": {
+                        "line": "Deep Ёлка"
+                    }
+                },
+                "list": [
+                    "First",
+                    "Second",
+                    "Third"
+                ],
+                "empty_list": [],
+                "shout": "Hello ADA LOVELACE and Ada lovelace"
+            }
+        },
+        {
+            "locale": "xx",
+            "key": "messages",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.welcome",
+            "value": "Welcome, :name!"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.welcome",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Welcome, ada lovelace!"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.welcome",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "value": ":count apple|:count apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ":count apple|:count apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "{0} No items|[1,4] A few items (:count)|[5,*] Many items (:count)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.empty",
+            "value": ""
+        },
+        {
+            "locale": "xx",
+            "key": "messages.empty",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": ""
+        },
+        {
+            "locale": "xx",
+            "key": "messages.empty",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.only_en",
+            "value": "English only"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.only_en",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "English only"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.only_en",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested",
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep :Thing"
+                }
+            }
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "title": "Nested title",
+                "deeper": {
+                    "line": "Deep Ёлка"
+                }
+            }
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.title",
+            "value": "Nested title"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.title",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Nested title"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.title",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.deeper",
+            "value": {
+                "line": "Deep :Thing"
+            }
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.deeper",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": {
+                "line": "Deep Ёлка"
+            }
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.deeper",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.deeper.line",
+            "value": "Deep :Thing"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.deeper.line",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Deep Ёлка"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.nested.deeper.line",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.list",
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "xx",
+            "key": "messages.list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": [
+                "First",
+                "Second",
+                "Third"
+            ]
+        },
+        {
+            "locale": "xx",
+            "key": "messages.list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.list.1",
+            "value": "Second"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.list.1",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Second"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.list.1",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.empty_list",
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.empty_list",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "messages.empty_list"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.empty_list",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "messages.shout",
+            "value": "Hello :NAME and :Name"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.shout",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello ADA LOVELACE and Ada lovelace"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.shout",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "Save",
+            "value": "Save"
+        },
+        {
+            "locale": "xx",
+            "key": "Save",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Save"
+        },
+        {
+            "locale": "xx",
+            "key": "Save",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "Hello, :name",
+            "value": "Hello, :name"
+        },
+        {
+            "locale": "xx",
+            "key": "Hello, :name",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Hello, ada lovelace"
+        },
+        {
+            "locale": "xx",
+            "key": "Hello, :name",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "Blank",
+            "value": "Blank"
+        },
+        {
+            "locale": "xx",
+            "key": "Blank",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Blank"
+        },
+        {
+            "locale": "xx",
+            "key": "Blank",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "no.such.key",
+            "value": "no.such.key"
+        },
+        {
+            "locale": "xx",
+            "key": "no.such.key",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "no.such.key"
+        },
+        {
+            "locale": "xx",
+            "key": "no.such.key",
+            "has_for_locale": false
+        },
+        {
+            "locale": "xx",
+            "key": "Not translated at all",
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "xx",
+            "key": "Not translated at all",
+            "replace": {
+                "name": "ada lovelace",
+                "thing": "ёлка"
+            },
+            "value": "Not translated at all"
+        },
+        {
+            "locale": "xx",
+            "key": "Not translated at all",
+            "has_for_locale": false
+        }
+    ],
+    "choices": [
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "لا تفاح"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "تفاحة واحدة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "تفاحتان"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 تفاحة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "تفاحة واحدة"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "تفاحتان"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 تفاحات"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "No items"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "A few items (1)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "A few items (2)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "A few items (3)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "A few items (4)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Many items (5)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Many items (6)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Many items (10)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Many items (11)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Many items (12)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Many items (13)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Many items (14)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Many items (19)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Many items (20)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Many items (21)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Many items (22)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Many items (25)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Many items (100)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Many items (101)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Many items (102)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Many items (103)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Many items (111)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Many items (112)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Many items (1000)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " No items"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " A few items (-2)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " A few items (-5)"
+        },
+        {
+            "locale": "ar",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three تفاحات"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "0 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "1 apple"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "2 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "-1 apple"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "-2 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 apples"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "No items"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "A few items (1)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "A few items (2)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "A few items (3)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "A few items (4)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Many items (5)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Many items (6)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Many items (10)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Many items (11)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Many items (12)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Many items (13)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Many items (14)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Many items (19)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Many items (20)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Many items (21)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Many items (22)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Many items (25)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Many items (100)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Many items (101)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Many items (102)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Many items (103)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Many items (111)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Many items (112)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Many items (1000)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " No items"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " A few items (-2)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " A few items (-5)"
+        },
+        {
+            "locale": "en",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three apples"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "0 pomme"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "1 pomme"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "2 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "-1 pomme"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "-2 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 pommes"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "No items"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "A few items (1)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "A few items (2)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "A few items (3)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "A few items (4)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Many items (5)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Many items (6)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Many items (10)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Many items (11)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Many items (12)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Many items (13)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Many items (14)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Many items (19)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Many items (20)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Many items (21)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Many items (22)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Many items (25)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Many items (100)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Many items (101)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Many items (102)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Many items (103)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Many items (111)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Many items (112)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Many items (1000)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " No items"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " A few items (-2)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " A few items (-5)"
+        },
+        {
+            "locale": "fr",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three pommes"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "0 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "1 jabłko"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "2 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "-1 jabłko"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "-2 jabłka"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 jabłek"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "No items"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "A few items (1)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "A few items (2)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "A few items (3)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "A few items (4)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Many items (5)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Many items (6)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Many items (10)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Many items (11)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Many items (12)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Many items (13)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Many items (14)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Many items (19)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Many items (20)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Many items (21)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Many items (22)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Many items (25)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Many items (100)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Many items (101)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Many items (102)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Many items (103)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Many items (111)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Many items (112)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Many items (1000)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " No items"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " A few items (-2)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " A few items (-5)"
+        },
+        {
+            "locale": "pl",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three jabłka"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "0 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "1 яблоко"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "2 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 яблоко"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 яблоко"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "-1 яблоко"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "-2 яблока"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 яблок"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "Нет элементов"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "Несколько (1)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "Несколько (2)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "Несколько (3)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "Несколько (4)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Много (5)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Много (6)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Много (10)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Много (11)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Много (12)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Много (13)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Много (14)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Много (19)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Много (20)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Много (21)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Много (22)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Много (25)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Много (100)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Много (101)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Много (102)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Много (103)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Много (111)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Много (112)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Много (1000)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " Нет элементов"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " Несколько (-2)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " Много (-5)"
+        },
+        {
+            "locale": "ru",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three яблока"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "0 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "1 яблуко"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "2 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 яблуко"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 яблуко"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "-1 яблуко"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "-2 яблука"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 яблук"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "No items"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "A few items (1)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "A few items (2)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "A few items (3)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "A few items (4)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Many items (5)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Many items (6)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Many items (10)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Many items (11)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Many items (12)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Many items (13)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Many items (14)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Many items (19)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Many items (20)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Many items (21)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Many items (22)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Many items (25)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Many items (100)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Many items (101)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Many items (102)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Many items (103)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Many items (111)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Many items (112)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Many items (1000)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " No items"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " A few items (-2)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " A few items (-5)"
+        },
+        {
+            "locale": "uk",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three яблука"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 0,
+            "value": "0 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 1,
+            "value": "1 apple"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 2,
+            "value": "2 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 3,
+            "value": "3 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 4,
+            "value": "4 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 5,
+            "value": "5 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 6,
+            "value": "6 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 10,
+            "value": "10 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 11,
+            "value": "11 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 12,
+            "value": "12 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 13,
+            "value": "13 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 14,
+            "value": "14 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 19,
+            "value": "19 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 20,
+            "value": "20 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 21,
+            "value": "21 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 22,
+            "value": "22 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 25,
+            "value": "25 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 100,
+            "value": "100 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 101,
+            "value": "101 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 102,
+            "value": "102 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 103,
+            "value": "103 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 111,
+            "value": "111 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 112,
+            "value": "112 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 1000,
+            "value": "1000 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": -1,
+            "value": "-1 apple"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": -2,
+            "value": "-2 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": -5,
+            "value": "-5 apples"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 0,
+            "value": "No items"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 1,
+            "value": "A few items (1)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 2,
+            "value": "A few items (2)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 3,
+            "value": "A few items (3)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 4,
+            "value": "A few items (4)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 5,
+            "value": "Many items (5)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 6,
+            "value": "Many items (6)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 10,
+            "value": "Many items (10)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 11,
+            "value": "Many items (11)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 12,
+            "value": "Many items (12)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 13,
+            "value": "Many items (13)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 14,
+            "value": "Many items (14)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 19,
+            "value": "Many items (19)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 20,
+            "value": "Many items (20)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 21,
+            "value": "Many items (21)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 22,
+            "value": "Many items (22)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 25,
+            "value": "Many items (25)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 100,
+            "value": "Many items (100)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 101,
+            "value": "Many items (101)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 102,
+            "value": "Many items (102)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 103,
+            "value": "Many items (103)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 111,
+            "value": "Many items (111)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 112,
+            "value": "Many items (112)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": 1000,
+            "value": "Many items (1000)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": -1,
+            "value": " No items"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": -2,
+            "value": " A few items (-2)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.ranges",
+            "number": -5,
+            "value": " A few items (-5)"
+        },
+        {
+            "locale": "xx",
+            "key": "messages.apples",
+            "number": 3,
+            "replace": {
+                "count": "three"
+            },
+            "value": "three apples"
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+{
+    "owlfold-laravel-lang": 1,
+    "locale": "ar",
+    "groups": {
+        "messages": {
+            "apples": "لا تفاح|تفاحة واحدة|تفاحتان|:count تفاحات|:count تفاحة|:count تفاحة"
+        }
+    },
+    "json": {}
+}

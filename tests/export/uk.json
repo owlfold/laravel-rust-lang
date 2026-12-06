@@ -1,0 +1,15 @@
+{
+    "owlfold-laravel-lang": 1,
+    "locale": "uk",
+    "groups": {
+        "messages": {
+            "welcome": "Ласкаво просимо, :name!",
+            "apples": ":count яблуко|:count яблука|:count яблук"
+        }
+    },
+    "json": {
+        "Save": "Зберегти",
+        "Hello, :name": "Привіт, :name",
+        "messages.welcome": "JSON wins over the group"
+    }
+}

@@ -1,0 +1,43 @@
+[package]
+name = "owlfold-laravel-lang"
+version = "0.1.0"
+description = "Laravel's lang/*.php and lang/*.json translations for Laravel Rust: __(), trans_choice() with Laravel's plural rules, :replacements, MiniJinja functions"
+edition = "2024"
+# Laravel Rust 0.2 requires Rust 1.99.
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/owlfold/laravel-rust-lang"
+authors = ["Volodymyr Pichkurov <31301297+vladimir-pitchkurov@users.noreply.github.com>"]
+readme = "README.md"
+keywords = ["laravel", "i18n", "translation", "localization", "plural"]
+categories = ["internationalization", "localization", "web-programming"]
+include = ["src/**", "export/**", "README.md", "CHANGELOG.md", "LICENSE.md"]
+
+[features]
+# Template functions for MiniJinja, the engine of Laravel Rust's views.
+minijinja = ["dep:minijinja"]
+# Read an export (build.rs code generation, or loading at run time).
+build = ["dep:serde_json"]
+
+[dependencies]
+regex = "1"
+rustc-hash = "2"
+minijinja = { version = "2", default-features = false, optional = true }
+serde_json = { version = "1", features = ["preserve_order"], optional = true }
+
+[dev-dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+minijinja = { version = "2", default-features = false, features = ["builtins", "serde"] }
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+doc_markdown = "allow"

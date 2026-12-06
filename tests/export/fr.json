@@ -1,0 +1,11 @@
+{
+    "owlfold-laravel-lang": 1,
+    "locale": "fr",
+    "groups": {
+        "messages": {
+            "apples": ":count pomme|:count pommes",
+            "welcome": "Bienvenue, :name !"
+        }
+    },
+    "json": {}
+}

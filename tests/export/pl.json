@@ -1,0 +1,10 @@
+{
+    "owlfold-laravel-lang": 1,
+    "locale": "pl",
+    "groups": {
+        "messages": {
+            "apples": ":count jabłko|:count jabłka|:count jabłek"
+        }
+    },
+    "json": {}
+}
